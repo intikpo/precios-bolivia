@@ -12,6 +12,24 @@ from src.utils.products import productos_unicos
 
 logger = logging.getLogger(__name__)
 
+PUBLIC_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:138.0) Gecko/20100101 Firefox/138.0",
+    "Accept": "application/json",
+    "Accept-Language": "en-US,en;q=0.5",
+    "uzlc": "true",
+    "Origin": "https://www.hipermaxi.com",
+    "Referer": "https://www.hipermaxi.com/",
+    "Sec-Fetch-Dest": "empty",
+    "Sec-Fetch-Mode": "cors",
+    "Sec-Fetch-Site": "same-site",
+}
+
+def get_public_session():
+    """Sesión sin autenticación: solo para endpoints /public/ y clasificaciones"""
+    session = requests.Session()
+    session.headers.update(PUBLIC_HEADERS)
+    return session, dict(PUBLIC_HEADERS)
+
 def get_session():
     session = requests.Session()
     session.verify = False
@@ -115,53 +133,73 @@ def get_categorias_subcategorias(session: requests.Session, headers: dict, base_
         logger.error(f"Error obteniendo categorías: {e}")
         return []
 
-def get_productos(session: requests.Session, headers: dict, base_url: str,
-                 id_market: int, id_locatario: int, id_categoria: int = None,
-                 id_subcategoria: int = None) -> List[Dict]:
+def get_productos(
+    session,
+    headers,
+    base_url,
+    id_market,
+    id_locatario,
+    subcategoria=None,
+    cantidad=100,
+):
     """
     Obtiene productos de una categoría específica con paginación
     """
     productos = []
     pagina = 1
-    cantidad = 1000
-    
+
     while True:
+        params = {
+            "IdMarket": id_market,
+            "IdLocatario": id_locatario,
+            "Pagina": pagina,
+            "Cantidad": cantidad,
+        }
+
+        if subcategoria is not None:
+            params["IdsSubcategoria[0]"] = subcategoria
+
+        url = f"{base_url}/public/productos"
+
         try:
-            url = f"{base_url}/public/productos"
-            params = {
-                'IdMarket': id_market,
-                'IdLocatario': id_locatario,
-                'Pagina': pagina,
-                'Cantidad': cantidad,
-            }
-            
-            if id_subcategoria is not None:
-                params['IdsSubcategoria[0]'] = id_subcategoria
-            
-            response = session.get(url, params=params, headers=headers, timeout=TIMEOUT)
-            #logger.info("URL real ejecutada: %s", response.url)
+            response = session.get(
+                url,
+                params=params,
+                headers=headers,
+                timeout=30,
+            )
+
             response.raise_for_status()
+
+            content_type = response.headers.get(
+                "Content-Type", ""
+            ).lower()
+
+            if "application/json" not in content_type:
+                raise RuntimeError(
+                    f"Respuesta inesperada de Hipermaxi. "
+                    f"Content-Type: {content_type}. "
+                    f"URL final: {response.url.split('?')[0]}"
+                )
+
             data = response.json()
-            
-            if data.get('ConError') or data.get('Estado') != 200:
+
+            dato = data.get("Dato", [])
+
+            if not dato:
                 break
-            
-            datos = data.get('Dato', [])
-            if not datos:
-                break
-            
-            productos.extend(datos)
-            
-            if len(datos) < cantidad:
-                break
-            
+
+            productos.extend(dato)
             pagina += 1
-            time.sleep(REQUEST_DELAY)
-            
-        except Exception as e:
-            logger.error(f"Error obteniendo productos página {pagina}: {e}")
-            break
-    
+
+        except Exception:
+            logger.exception(
+                "Error obteniendo productos de Market %s, página %s",
+                id_market,
+                pagina,
+            )
+            raise
+
     return productos
 
 def scrape_hipermaxi(config: dict) -> List[Dict]:
@@ -174,7 +212,7 @@ def scrape_hipermaxi(config: dict) -> List[Dict]:
     tipo_servicio_filter = config.get('tipo_servicio_filter', [1])
     
     # Crear sesión autenticada
-    session, headers = get_session()
+    session, headers = get_public_session()
     
     #sucursales = get_sucursales(session, headers, base_url, tipo_servicio_filter)
     # definimos las sucursales con las que se trabajará
