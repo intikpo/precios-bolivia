@@ -1943,6 +1943,8 @@
 35011363,Hipertal H 80/12.5Mg X Comprimido
 35011364,Cortirel Prednisona 20 Mg / 5 Ml Suspensión X 60 Ml
 3501137,Maraden 500Mg X 5 Amp/5Ml Acido Tranexamico
+35011380,Barinib 2Mg Baricitinib X Comprimido Recubierto
+35011381,Levinex Solución Oral 100Mg/Ml Levetiracetam X 100Ml
 350141,Baja Lengua X 100 Uni
 350191,Botiquin Metalico Mediano
 350252,Toallitas Femeninas Nosotras Natural Buenas Noches X 10 Unidades
@@ -4657,6 +4659,7 @@
 610985012303,Pack Elvive Shampoo+Acondicionador 370Ml Glycolic Cristal
 610985012310,Pack Elvive Shampoo 370Ml+Crema Para Peinar Anticaída
 610985012327,Pack Garnier Fructis Hair Food Piña Shampoo 300Ml + Mascarilla 350Ml
+610985081750,Conkal 1Mg/Ml Risperidona Gotas Orales X 20 Ml
 610985571916,Pack Elvive Shampoo 370Ml + Crema 500Ml 3 En 1 Reparación Total 5
 610985572197,Beter Calendario De Adviento
 612197111119,Enterex Espesante X 227G
@@ -9294,8 +9297,10 @@
 7730969309366,Sacumic 200 Sacubitrilo / Valsartan X Comprimido Recubierto
 7730969309434,Deoflora Bacillus Clausii Suspensión X Ampolla Bebibles / 5Ml
 7730969309519,Goval 2Mg X 30 Comp Risperidona
+7730969309526,Lixenta 5Mg X 30 Comp Linagliptina
 7730969309557,Zvopran Vonoprazan 10Mg X Comprimido
 7730969309588,Zvopran Vonoprazan 20Mg X Comprimido
+7730969309656,Lixenta Plus 25/850Mg X 30 Comp Linaglipti/Metfor
 7730969309748,Turpial Safinamida 50Mg X Comprimido
 7730969309755,Turpial Sadinamida 100Mg X Comprimido
 7730979090582,Cabertrix 0.5Mg X 2 Comp Cabergolina N-B
@@ -9676,6 +9681,8 @@
 7750215032961,Sérum Portugal Hy-Advance Complex Reafirma X 30Ml
 7750215034187,Pack Portugal Verbena Crema Corporal + Gel De Ducha + Neceser
 7750215034200,Pack Portugal Leche De Almendras Crema Corporal + Gel De Ducha + Neceser
+7750215034224,Pack Portugal Quinua Y Avena Crema Corporal + Exfoliante + Gel De Ducha + Neceser
+7750215034231,Pack Portugal Color Balm Bálsamos Labiales
 7750215034248,Pack Portugal Hy Advance Complex Hidratacion + Neceser
 7750215034255,Pack Portugal Hy Advance Complex Antioxidant + Neceser
 7750215048931,Agua De Colonia Portugal Cítrica X 250Ml
@@ -10097,6 +10104,9 @@
 7770000034253,Suplemento Advanced Sport Dextromax Doypack X 1000G
 7770000034260,Suplemento Advanced Sport Maltoforce Doypack X 1000G
 7770000034277,Suplemento En Polvo Palatinosa X 400G
+7770000034468,Advanced Sport Proteina Isolada X 40Gr Chocolate
+7770000034529,Advanced Sport Proteina De Leche X 40Gr Chocolate
+7770000034536,Advanced Sport Proteina De Leche X 1000Gr Chocolate
 7770000590049,Ters 2.5Mg/0.5Ml Tirzepatida Sc X Frasco / Ampolla
 7770000590063,Ters 15Mg/0.5Ml Tirzepatida Sc X Frasco / Ampolla
 7770016420019,Edulcorante Stevia En Polvo Dul-C X 50G
@@ -10875,6 +10885,9 @@
 7770108107156,Inflatin 50Mg X 20 Comp Lib Prol Mirabegron
 7770108107170,Shampoo Anticaspa Puloxil-Z Ketoconazol + Piritionato De Zinc X 90Ml
 7770108107187,Dermocutyl Jabón De Carbón Activado X 75G
+7770108107262,Propofol 1% 10 Mg/Ml Iv Ampollas X 20Ml
+7770108107279,Propofol 1% 10 Mg/Ml Iv Frasco/Ampolla X 50Ml
+7770108107286,Paracetamol 1% P/V 10Mg/Ml Iv Solución Para Infusión X 100Ml
 7770108107309,Pañales Babu By Pompiglos Xxxg X 40 Unidades
 7770108107316,Estimulid Pro Minoxidil + Finasterida Solución X 60Ml
 7770108110095,Jugo De Sábila Aloe Valencia X 1 L
@@ -11581,7 +11594,7 @@
 7771011352633,Danixe 5Mg Dapagliflozina X Comprimido Recubierto
 7771011352664,Danixe 10Mg Dapagliflozina X Comprimido Recubierto
 7771011352695,Novadol Mujer X Cápsula
-7771011352954,Slender 3Mg X 35 Comp Semaglutida
+7771011352954,Slender 3Mg Semaglutida X Comprimido
 7771011352985,Slender 7Mg X 35 Comp Semaglutida
 7771011353012,Slender 14Mg Semaglutida X Comprimido
 7771011353159,Slender 1.34Mg/Ml Sc X 1 Amp/3Ml Semaglutida(Frio)
@@ -13187,6 +13200,7 @@
 7775110090274,Glibex 100Mg Sitagliptina X Comprimido
 7775110090397,Ibumed 600Mg X 30 Cap Blandas Ibuprofeno
 7775110090403,Cipromed Ciprofloxacina 500Mg X Comprimido Recubierto
+7775110090427,Acitran 500Mg Ácido Tranexámico X Comprimido Recubierto
 7775110090472,Vitamina C Vitacid 1000Mg X100 Tabletas
 7775110090489,Cobacid Vitamina B12 1000Mcg X100 Tabletas
 7775110090496,Dicloprol 50Mg Diclofenaco X 100 Tabletas
@@ -13232,6 +13246,7 @@
 7775110091172,Cefibac 100Mg/5Ml Cefixima Suspensión Oral X 50Ml
 7775110091189,Colirio Visualiv Nafazolina X 10Ml
 7775110091196,Bactazin 500Mg Azitromicina X Comprimido
+7775110091240,Neuprel 75Mg Pregabalina X Cápsula Dura
 7775110100027,Hidrolágeno Pack Q10 X 30 Sobres + Tomatodo
 7775110100041,Colágeno Hidrolageno Hpro Pack Regalo X 30 Sobres
 7775110100058,Saypha Filler Lidocaine Hialuronato Sodio 23Mg X Jeringa
@@ -16628,6 +16643,7 @@
 7896108016240,Suplemento Alimentario Condricart Ultra Power X 60 Capsulas
 7896115700019,Shampoo Tralala Kids Hidrakids X 480Ml
 7896115700026,Acondicionador Tralala Kids Hidrakids X 480Ml
+7896115700033,Crema Para Peinar Tralala Kids Hidrakids X 300 Ml
 7896115700095,Crema Dental Tralala Kids Uva X 50G
 7896115700392,Talco Tralala Baby Suave Lavanda X 160G
 7896115700408,Talco Tralala Baby Hidrata Aloe Vera X 160G
@@ -18236,6 +18252,7 @@
 8436547471560,Fontactiv Junior Vainilla Suplemento Nutricional X 400G
 8436547472512,Suplemento Nutricional Fontactiv Junior Sabor A Chocolate X 400G
 8436547472536,Suplemento Nutricional Fontactiv Junior Fresa X 400G
+8436574364460,Protector Solar Heliocare 360 Acnimat Spf50+ X 50Ml
 8436574364866,Sérum Gel Facial Endocare Radiance C Ferulic X 30 Ml
 8436589051065,Martiderm Shots Vitamin C Antiox X 20Ml
 8436589051089,Martiderm Shots Hyaluronic Firm Gel X 20Ml
